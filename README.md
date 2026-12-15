@@ -123,19 +123,19 @@ The first side panels were held together with magnets. They printed well, but th
 
 | Cut chassis | Wiring layout |
 |:---:|:---:|
-| <img src="assets/chassis.jpg" width="300"> | <img src="assets/wiring.jpg" width="300"> |
+| <img src="assets/sq_chassis.jpg" width="340"> | <img src="assets/sq_wiring.jpg" width="340"> |
 
 | Cameras, display and IMU added | Printed mounts |
 |:---:|:---:|
-| <img src="assets/first_electronics.jpg" width="300"> | <img src="assets/mounts_printed.jpg" width="300"> |
+| <img src="assets/sq_first_electronics.jpg" width="340"> | <img src="assets/sq_mounts_printed.jpg" width="340"> |
 
 | Testing prototype shell | Final assembly before painting |
 |:---:|:---:|
-| <img src="assets/assembly_blue.jpg" width="300"> | <img src="assets/assembly_bench.jpg" width="300"> |
+| <img src="assets/sq_assembly_blue.jpg" width="340"> | <img src="assets/sq_assembly_bench.jpg" width="340"> |
 
 | Final wiring | Paint job done |
 |:---:|:---:|
-| <img src="assets/wiring_final.jpg" width="300"> | <img src="assets/paint_job_done.jpg" width="300"> |
+| <img src="assets/sq_wiring_final.jpg" width="340"> | <img src="assets/sq_paint_job_done.jpg" width="340"> |
 
 ### 4. Code
 
@@ -199,7 +199,7 @@ Most testing was on the real robot, with saved camera captures to replay and tun
 
 | A test run | On the practice mat |
 |:---:|:---:|
-| <img src="assets/test_run.gif" width="280"> | <img src="assets/course_top_view.jpg" width="280"> |
+| <img src="assets/sq_test_run.gif" width="340"> | <img src="assets/sq_course_top_view.jpg" width="340"> |
 
 ## How I used AI
 
