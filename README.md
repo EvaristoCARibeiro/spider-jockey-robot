@@ -5,7 +5,7 @@ A Minecraft-themed robot that drives a road course on its own: it stays in its l
 Built for CSE 40883 Robotics Studio at the University of Notre Dame, Fall 2026.
 
 <p align="center">
-  <img src="assets/hero.jpg" width="500" alt="S1J1 with its skeleton rider">
+  <img src="assets/hero.jpg" width="450" alt="S1J1 with its skeleton rider">
 </p>
 
 | 360° view | Final exam run |
@@ -60,10 +60,7 @@ S1J1 is a spider with a skeleton plushie riding it. **S1J1** stands for **S**pid
             └──► finish mat ──► PARK ──► DANCE
 ```
 
-<details>
-<summary><b>Main components (bill of materials)</b></summary>
-
-<br>
+## Main components (bill of materials)
 
 | | Part | What it does |
 |:---:|---|---|
@@ -78,14 +75,9 @@ S1J1 is a spider with a skeleton plushie riding it. **S1J1** stands for **S**pid
 
 Also on board: a USB side camera, a USB sound card, an amplifier and two speakers.
 
-</details>
-
 ## The build
 
-<details>
-<summary><b>1. Brainstorming</b></summary>
-
-<br>
+### 1. Brainstorming
 
 I had the idea over the summer: a robot that looks like a Minecraft spider jockey.
 
@@ -93,14 +85,9 @@ The hard part was proportions. A Minecraft spider does not fit well on a 14 × 8
 
 | The inspiration | Cardboard prototype |
 |:---:|:---:|
-| <img src="assets/inspiration.png" width="350"> | <img src="assets/cardboard.jpg" width="350"> |
+| <img src="assets/sq_inspiration.png" width="350"> | <img src="assets/sq_cardboard.jpg" width="350"> |
 
-</details>
-
-<details>
-<summary><b>2. 3D design</b></summary>
-
-<br>
+### 2. 3D design
 
 All parts were modeled in Onshape, using the cardboard prototype as the reference.
 
@@ -114,24 +101,19 @@ The first parts were the battery and switch mounts, checked in the slicer before
 
 | Battery box | Switch mount |
 |:---:|:---:|
-| <img src="assets/slicer_battery_box_v2.png" width="400"> | <img src="assets/slicer_switch_mount_v2.png" width="400"> |
+| <img src="assets/sq_slicer_battery_box.png" width="350"> | <img src="assets/sq_slicer_switch_mount.png" width="350"> |
 
 The first side panels were held together with magnets. They printed well, but the magnets were far too weak, so I redesigned them.
 
 | First version (magnets) | Redesign |
 |:---:|:---:|
-| <img src="assets/cad_panels_v1.png" width="350"> | <img src="assets/cad_panels_v2.png" width="350"> |
+| <img src="assets/sq_cad_panels_v1.png" width="350"> | <img src="assets/sq_cad_panels_v2.png" width="350"> |
 
 | Head shell | Shell with camera posts |
 |:---:|:---:|
-| <img src="assets/cad_head_shell.png" width="350"> | <img src="assets/cad_camera_shell.png" width="350"> |
+| <img src="assets/sq_cad_head_shell.png" width="350"> | <img src="assets/sq_cad_camera_shell.png" width="350"> |
 
-</details>
-
-<details>
-<summary><b>3. Manufacturing and wiring</b></summary>
-
-<br>
+### 3. Manufacturing and wiring
 
 - Moved the motor mounts together at the back, then hand-sawed openings so the wheels sit inside the base
 - Cut two more pieces from the front to fit the spider head, and sanded them
@@ -147,16 +129,15 @@ The first side panels were held together with magnets. They printed well, but th
 |:---:|:---:|
 | <img src="assets/first_electronics.jpg" width="300"> | <img src="assets/mounts_printed.jpg" width="300"> |
 
-| Printed shell going on | Before painting |
+| Testing prototype shell | Final assembly before painting |
 |:---:|:---:|
-| <img src="assets/assembly_bench.jpg" width="300"> | <img src="assets/assembly_blue.jpg" width="300"> |
+| <img src="assets/assembly_blue.jpg" width="300"> | <img src="assets/assembly_bench.jpg" width="300"> |
 
-</details>
+| Final wiring | Paint job done |
+|:---:|:---:|
+| <img src="assets/wiring_final.jpg" width="300"> | <img src="assets/paint_job_done.jpg" width="300"> |
 
-<details>
-<summary><b>4. Code</b></summary>
-
-<br>
+### 4. Code
 
 Everything is in Python, in [`code/`](code). Vision uses OpenCV and NumPy, with no trained models.
 
@@ -202,12 +183,7 @@ code/
 
 Other files in the folder are earlier versions, quiz code and test tools.
 
-</details>
-
-<details>
-<summary><b>5. Testing: what broke and how I fixed it</b></summary>
-
-<br>
+### 5. Testing: what broke and how I fixed it
 
 | Problem | Fix |
 |---|---|
@@ -225,12 +201,7 @@ Most testing was on the real robot, with saved camera captures to replay and tun
 |:---:|:---:|
 | <img src="assets/test_run.gif" width="280"> | <img src="assets/course_top_view.jpg" width="280"> |
 
-</details>
-
-<details>
-<summary><b>How I used AI</b></summary>
-
-<br>
+## How I used AI
 
 My first coding sprint did not go well. What worked was a three-step loop:
 
@@ -243,12 +214,7 @@ My first coding sprint did not go well. What worked was a three-step loop:
 
 I rejected overcomplicated ideas and anything that did not work on the real robot.
 
-</details>
-
-<details>
-<summary><b>Controls and running it</b></summary>
-
-<br>
+## Controls and running it
 
 | PS5 input | Action |
 |---|---|
@@ -272,8 +238,6 @@ python3 robot_controller_auto.py
 ```
 
 It needs OpenCV, NumPy, pygame, Picamera2, pyserial, pydub and the Adafruit BNO055 library.
-
-</details>
 
 ## More
 

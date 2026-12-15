@@ -552,7 +552,7 @@ Photos of the parts before and after painting.
 **Result (What worked, failed, or changed?)**  
 The robot now looks like my Spider Jockey \[?\]. Some things to adjust: fit of the pieces, camera view, and access to the electronics \[?\]
 
-<p><img src="assembly_bench.jpg" width="260"> <img src="hero.jpg" width="260"></p>
+<p><img src="assembly_bench.jpg" width="260"> <img src="paint_job_done.jpg" width="260"></p>
 
 **AI use (What did you accept, reject, and modify?)**  
 N/A (physical build) \[?\]
