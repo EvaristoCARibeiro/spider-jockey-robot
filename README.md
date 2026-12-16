@@ -2,7 +2,7 @@
 
 A Minecraft-themed robot that drives a road course on its own: it stays in its lane, reads signs, turns at intersections and stops at the finish.
 
-Built for CSE 40883 Robotics Studio at the University of Notre Dame, Fall 2026.
+Built by **Evaristo Campos de Abreu Ribeiro** ([LinkedIn](https://www.linkedin.com/in/evaristoribeiro/)) for CSE 40883 Robotics Studio at the University of Notre Dame, Fall 2026.
 
 <p align="center">
   <img src="assets/hero.jpg" width="450" alt="S1J1 with its skeleton rider">
@@ -244,6 +244,8 @@ It needs OpenCV, NumPy, pygame, Picamera2, pyserial, pydub and the Adafruit BNO0
 The full week-by-week story is in my [engineering log](assets/engineering_log.md).
 
 ## Credits
+
+Designed, built and programmed by Evaristo Campos de Abreu Ribeiro. Find me on [LinkedIn](https://www.linkedin.com/in/evaristoribeiro/).
 
 Some of the fundamental drivers and the initial controller template were provided by Prof. Robert McLaughlin.
 
